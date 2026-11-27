@@ -1,0 +1,11 @@
+id_venda,data_venda,produto,categoria,quantidade,preco_unitario,valor_total,cidade,estado
+1,2026-01-05,Notebook,Eletrônicos,2,3500.00,7000.00,Caxias,MA
+2,2026-01-06,Mouse,Informática,5,50.00,250.00,Teresina,PI
+3,2026-01-07,Teclado,Informática,3,120.00,360.00,Caxias,MA
+4,2026-01-08,Monitor,Eletrônicos,2,900.00,1800.00,Imperatriz,MA
+5,2026-01-09,Cadeira,Escritório,1,750.00,750.00,Timon,MA
+6,2026-01-10,Notebook,Eletrônicos,1,3500.00,3500.00,Teresina,PI
+7,2026-01-11,Mouse,Informática,10,50.00,500.00,Imperatriz,MA
+8,2026-01-12,Monitor,Eletrônicos,3,900.00,2700.00,Caxias,MA
+9,2026-01-13,Cadeira,Escritório,2,750.00,1500.00,Teresina,PI
+10,2026-01-14,Teclado,Informática,4,120.00,480.00,Timon,MA
